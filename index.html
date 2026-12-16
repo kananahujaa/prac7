@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>CSS Effects and Animation</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f2f5f9;
+            padding: 35px
+        }
+
+        h1 {
+            color: #173b63
+        }
+
+        h1::after {
+            content: "";
+            display: block;
+            width: 75px;
+            height: 4px;
+            background: #e19a36;
+            margin: 10px auto
+        }
+
+        .card {
+            max-width: 420px;
+            margin: 25px auto;
+            padding: 25px;
+            background: white;
+            border: 1px solid #cbd5e1;
+            -radius: 10px
+        }
+
+        .card::before {
+            content: "★ ";
+            color: #d69b22
+        }
+
+        button {
+            background: #245b9b;
+            color: white;
+            border: 0;
+            padding: 12px 22px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: transform .25s, background .25s
+        }
+
+        button:hover {
+            background: #173b63;
+            transform: scale(1.06)
+        }
+
+        button:active {
+            transform: scale(.97)
+        }
+
+        .ball {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: #2a9d75;
+            margin: 25px auto;
+            animation: float 2s ease-in-out infinite alternate
+        }
+
+        @keyframes float {
+            from {
+                transform: translateY(0)
+            }
+
+            to {
+                transform: translateY(-18px)
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>CSS Interactive Effects</h1>
+    <div class="card">Hover over the button to see the effect.</div> <button>Explore</button>
+    <div class="ball"></div>
+</body>
+
+</html>
